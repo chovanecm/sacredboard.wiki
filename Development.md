@@ -10,7 +10,7 @@ do so by executing:
 
 `python setup.py test`
 
-Test files are located in the `sacredboard/tests directory`
+Test files are located in the `sacredboard/tests` directory
 
 ### JavaScript Tests
 A compromise solution has been found in the QUnit framework that
