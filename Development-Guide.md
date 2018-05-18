@@ -7,7 +7,7 @@ Sacredboard can be developed on any machine supporting Python 3.5+ and Node.js, 
 
     sudo apt install python3 libpython3-dev python3-venv build-essential git nodejs npm
 
-Make sure your distribution of [Node.js](https://nodejs.org/en/) comes with the LTS 8.x version. If not, please install it separately.
+Make sure your distribution of [Node.js](https://nodejs.org/en/) comes with the LTS 8.x version (or newer). If not, please install it separately.
 
 ### Running from source
 Clone:
